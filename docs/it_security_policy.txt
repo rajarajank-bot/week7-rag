@@ -1,0 +1,5 @@
+IT Security and Device Policy
+All employees must use strong passwords with at least 12 characters and enable 2FA.
+Company laptops must not be used for unauthorized software downloads.
+VPN is mandatory when accessing internal databases from public Wi-Fi.
+Lost or stolen devices must be reported to IT Helpdesk within 2 hours.
