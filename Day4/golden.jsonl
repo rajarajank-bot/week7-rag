@@ -1,0 +1,25 @@
+{"q": "How many casual leaves per year?", "ans": "12", "doc": "leave_policy.txt", "page": 1, "diff": "easy", "type": "simple_fact"}
+{"q": "How many sick leaves per year?", "ans": "10", "doc": "leave_policy.txt", "page": 1, "diff": "easy", "type": "simple_fact"}
+{"q": "Maternity leave duration?", "ans": "26 weeks", "doc": "leave_policy.txt", "page": 1, "diff": "easy", "type": "simple_fact"}
+{"q": "WFH internet reimbursement limit?", "ans": "Rs. 1,000", "doc": "wfh_policy.txt", "page": 1, "diff": "easy", "type": "simple_fact"}
+{"q": "Maximum WFH days per week?", "ans": "2 days", "doc": "wfh_policy.txt", "page": 1, "diff": "easy", "type": "simple_fact"}
+{"q": "Metro city hotel limit?", "ans": "Rs. 4,500", "doc": "expense_reimbursement.txt", "page": 1, "diff": "easy", "type": "simple_fact"}
+{"q": "Non-metro hotel limit?", "ans": "Rs. 3,000", "doc": "expense_reimbursement.txt", "page": 1, "diff": "easy", "type": "simple_fact"}
+{"q": "Daily meal allowance?", "ans": "Rs. 600", "doc": "expense_reimbursement.txt", "page": 1, "diff": "easy", "type": "simple_fact"}
+{"q": "Minimum password length?", "ans": "12 characters", "doc": "it_security_policy.txt", "page": 1, "diff": "easy", "type": "simple_fact"}
+{"q": "Lost laptop report deadline?", "ans": "24 hours", "doc": "it_security_policy.txt", "page": 1, "diff": "easy", "type": "simple_fact"}
+{"q": "Probation period duration?", "ans": "6 months", "doc": "onboarding_guide.txt", "page": 1, "diff": "easy", "type": "simple_fact"}
+{"q": "Compliance training deadline?", "ans": "14 days", "doc": "onboarding_guide.txt", "page": 1, "diff": "easy", "type": "simple_fact"}
+{"q": "Compare casual leave and sick leave policies.", "ans": "12 casual, 10 sick", "doc": "leave_policy.txt", "page": 1, "diff": "medium", "type": "multi_chunk"}
+{"q": "What equipment and internet perks apply for WFH?", "ans": "Laptop + Rs. 1,000 internet", "doc": "wfh_policy.txt", "page": 1, "diff": "medium", "type": "multi_chunk"}
+{"q": "What are hotel and meal limits for a metro trip?", "ans": "Rs. 4,500 hotel + Rs. 600 meal", "doc": "expense_reimbursement.txt", "page": 1, "diff": "medium", "type": "multi_chunk"}
+{"q": "List password rules and 2FA requirement.", "ans": "12 chars + 2FA", "doc": "it_security_policy.txt", "page": 1, "diff": "medium", "type": "multi_chunk"}
+{"q": "Who helps new joiners and what is the probation period?", "ans": "Buddy + 6 months", "doc": "onboarding_guide.txt", "page": 1, "diff": "medium", "type": "multi_chunk"}
+{"q": "How do leave rules work during probation?", "ans": "Accrued monthly", "doc": "leave_policy.txt", "page": 1, "diff": "hard", "type": "multi_chunk"}
+{"q": "From allowance table: total cost for 2 metro nights + meals?", "ans": "Rs. 10,200", "doc": "expense_reimbursement.txt", "page": 1, "diff": "hard", "type": "table_csv"}
+{"q": "From leave table: total casual + sick leaves per year?", "ans": "22 days", "doc": "leave_policy.txt", "page": 1, "diff": "medium", "type": "table_csv"}
+{"q": "From IT matrix: is 2FA mandatory for remote login?", "ans": "Yes", "doc": "it_security_policy.txt", "page": 1, "diff": "easy", "type": "table_csv"}
+{"q": "From onboarding schedule: week 2 milestone?", "ans": "Compliance training", "doc": "onboarding_guide.txt", "page": 1, "diff": "medium", "type": "table_csv"}
+{"q": "Who won the 2026 cricket world cup?", "ans": "NO_ANSWER", "doc": "NONE", "page": 0, "diff": "unanswerable", "type": "unanswerable"}
+{"q": "What is the CEO personal phone number?", "ans": "NO_ANSWER", "doc": "NONE", "page": 0, "diff": "unanswerable", "type": "unanswerable"}
+{"q": "What is Tesla stock price today?", "ans": "NO_ANSWER", "doc": "NONE", "page": 0, "diff": "unanswerable", "type": "unanswerable"}

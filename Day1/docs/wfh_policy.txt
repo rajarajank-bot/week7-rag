@@ -1,0 +1,5 @@
+Work From Home (WFH) Policy
+Employees follow a hybrid work model: 3 days in office and 2 days remote per week.
+Core working hours are from 10:00 AM to 4:00 PM IST.
+Permanent WFH requires written approval from the VP of Engineering.
+Internet reimbursement is capped at Rs. 1,000 per month for remote days.
