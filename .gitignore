@@ -7,3 +7,5 @@ qdrant_local/
 __pycache__/
 */__pycache__/
 *.pyc
+.pytest_cache/
+*/.pytest_cache/
