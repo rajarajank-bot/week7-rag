@@ -1,0 +1,6 @@
+Company HR Document #20
+Section 1: Standard policy guidelines for HR team.
+Casual leaves are 12 days per year. Sick leaves are 10 days per year.
+WFH internet reimbursement is Rs. 1,000/month. Hotel limit in metro cities is Rs. 4,500/night.
+Passwords must be 12 characters long with 2FA enabled. Lost laptops must be reported within 24 hours.
+Document ID: HR-20 | Year: 2025.
