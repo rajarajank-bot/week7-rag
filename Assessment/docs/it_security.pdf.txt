@@ -1,0 +1,1 @@
+Passwords must be at least 12 characters with 2FA enabled. Lost laptops must be reported within 24 hours.
